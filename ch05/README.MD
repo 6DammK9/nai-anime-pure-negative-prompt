@@ -1,4 +1,4 @@
-# Chapter 05: AstolfoMix. #
+# Chapter 05: AstolfoMix #
 
 - Never thought that it can be a hobby project for such a long time. 
 

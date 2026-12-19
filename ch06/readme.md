@@ -1,4 +1,4 @@
-# Chapter 06: Finetuning in vanilla approach. #
+# Chapter 06: Finetuning in vanilla approach #
 
 [Joining the cult of Arch linux.](./manjaro/readme.md)
 
