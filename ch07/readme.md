@@ -30,6 +30,10 @@ Right now there are **coincidences**, or "signals", which I didn't plan, or gamb
 
 - A1111, or any gradio based application, or ComfyUI, has its own API to let agent interact. It is already available almost since day one. MCP / skills can be easily vibed or searched.
 
+- Poitical issue also:
+  - I started [ch06](../ch06/) mainly because HuggingFace putting a global storage limit, fearing of disappearing of most open training dataset (then I actually trained it)
+  - Now the [TRACE act](https://www.thetechbag.com/blog/trace-act-hugging-face-github-foreign-ai-model-downloads) may for HuggingFace to perform KYC or log downloads of the open weight models. HF is heavily depended from VLLM, yet VLLM is one of the major inference engine, which I should act fast to have my own local LLM instead of months later. *I don't see other international public CDN yet.*
+
 Since the **ingredients of a full local agent** is fufilled, I can have some automated works to keep image generation never stop and having more fun on it. I will keep the vibed content at reasonable level, so expect neuralese and sometimes tone change.
 
 ## Limitation of LLMs to remind me where the fun stops ##
