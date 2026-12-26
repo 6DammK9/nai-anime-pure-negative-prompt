@@ -6,7 +6,7 @@
 
 ## File strcture ##
 
-- [chats](./chats/): Excerpt of chat logs that I found is useful.
+- [chats](./chats/): Excerpt of chat logs that I found is useful. I will add my comment / context in the first session.
 
 - [glances](./glances/): HW Monitor for my LLM rig when I don't want to switch my screen output.
 
