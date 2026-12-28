@@ -2,7 +2,7 @@
 
 ## Chapter 04a: A (very dumb) batch script for multiple WebUI instances ##
 
-Self explained. Written for ex-mining rig if I can get one of them eventually. 
+Self explained. Written for ex-mining rig if I can get one of them eventually.
 
 - Place all `*.bat` to the WebUI directory.
 - Modify the scripts if necessary. [Tested with 5 cards, and PCH bottleneck is confirmed.](https://www.instagram.com/p/CwcZQLhy1ad/)
@@ -49,7 +49,7 @@ Self explained. Written for ex-mining rig if I can get one of them eventually.
 
 - If you are able to reach local salvage brokers (or some retailers / individual deals), you already get the cheapest price. I bought some server RAMs which are cheaper than Xianyu. Notice that low price from Taobao / Xianyu are mainly because of [EMH](https://en.wikipedia.org/wiki/Efficient-market_hypothesis) and the major international salvage parts marketplace. For counter example, local price of RTX 4090(D) may be chaper than Taobao / Xianyu because of high demand and tariff.
 
-- Logistic preference between Taobao / Xianyu are different. Taobao has "official logistic agent" while Xianyu doesn't. Also there is an unique "Consolidated Consignment (集運)" system to reduce logistic cost, instead of conventional courier which is usually direct shipping. 
+- Logistic preference between Taobao / Xianyu are different. Taobao has "official logistic agent" while Xianyu doesn't. Also there is an unique "Consolidated Consignment (集運)" system to reduce logistic cost, instead of conventional courier which is usually direct shipping.
 
 - For "consolidated consignment": First seller send the good to assigned storage, which is owned by the consolidator, then you tell the consolidator to send the goods to the detination, which is usually pickup points owned by the consolidator also. For some bizzare cases (preffered by me), the "pickup point" can be lockers in some public space (e.g. laundry shop, bus terminals) open for 24/7, then pickup the goods in midnight. Sometimes direct shipping is not applicable for insecure places.
 
