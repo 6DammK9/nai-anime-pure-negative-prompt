@@ -266,3 +266,25 @@ Workers: hashing: 0 | get upload mode: 0 | pre-uploading: 9 | committing: 0 | wa
 0966.tar: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1.54G/1.54G [44:24<00:00, 576kB/s] 
 0995.tar:  96%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▉          | 1.48G/1.54G [47:37<00:06, 10.9MB/s] 
 ```
+
+### 261231: Upload by batch, and peek on file contents ###
+
+- I hit 429 by commiting many files at once (from 1k down to 150?), therefore `simple_upload_barched.py` is craeted.
+
+- Meanwhile, I need to apply the changes into the `meta_*.json` which is pain since there are not much space to debug. Here is the Powershell command to peek the contents from a large file.
+
+```ps1
+[System.Text.Encoding]::UTF8.GetString((Get-Content -Path "meta_cap.json" -Encoding Byte -TotalCount 1024))
+```
+
+- Patch log:
+
+```json
+{"entries": 4277617, "replaced": 506042, "equal_passthru": 1593, "repl_old_not_tags": 0, "bad_old": 0, "missing_count": 0, "passthru_tags_n": 0, "src_bytes": 5536122962, "dst_bytes": 5708682148, "secs": 1644, "repl_map_n": 507635, "noimage_n": 1593, "passthru_tags_all_imageless": true}
+```
+
+- **Inplace patching the JSON** and repacking to `*.tar.gz` will be handled in python script.
+
+```json
+{"updated": "2026-12-31 15:29:16", "sample_vs_tar_mismatches": 0, "member": ["meta_cap.json", 5708682148, 1740416307, "0o666"], "targz_bytes": 1686438601, "v2_json_bytes": 5708682148, "v2_sha256": "d54df91539eca30eb4670ade180bfe10b7c81d8151d0d20cf0a5d859a167dcf8", "extract_sha256": "d54df91539eca30eb4670ade180bfe10b7c81d8151d0d20cf0a5d859a167dcf8", "header_matches_original": true, "sha_match": true, "secs_total": 92}
+```
